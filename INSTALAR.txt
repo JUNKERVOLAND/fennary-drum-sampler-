@@ -1,0 +1,30 @@
+FENNARY DRUM SAMPLER  -  Instalacion en Windows + Ableton Live
+==============================================================
+
+1) Copia la CARPETA "Fennary Drum Sampler.vst3" completa a:
+
+      C:\Program Files\Common Files\VST3\
+
+   (Si Windows pide permiso de administrador, aceptalo.)
+
+2) En Ableton Live: Options > Preferences > Plug-ins
+   - Activa "Use VST3 Plug-In System Folders".
+   - Pulsa "Rescan".
+
+3) En el navegador de Live: Plug-ins > VST3 > Fennary Drum Sampler.
+   Arrastralo a una pista MIDI.
+
+Uso
+---
+- 16 pads, igual que el Drum Rack: el pad inferior izquierdo es la nota C1 (36) y sube hasta D#2 (51).
+- Arrastra samples (o una carpeta entera) desde el Explorador de Windows a los pads.
+  Tambien: clic derecho en un pad > Cargar sample / Cargar carpeta / Vaciar.
+- Clic en un pad = lo seleccionas y suena. Las perillas de abajo afectan al pad seleccionado:
+  PITCH, DECAY, FILTER (pasa-bajos), RESO, SEND (envio a la reverb), PAN, VOL.
+  CHOKE: pads del mismo grupo se cortan entre si (ej. hi-hat abierto/cerrado).
+- Doble clic en una perilla la restablece.
+- REVERB, COMPRESSOR y MASTER son globales (el compresor esta apagado con THRESH en 0 dB).
+- Los samples se guardan como RUTAS: no muevas ni borres los archivos o el pad quedara vacio.
+- El boton "+" guarda el kit como preset (Documentos\Fennary\Presets); "<" y ">" los recorren.
+
+Tambien se incluye "Fennary Drum Sampler.exe" (version independiente) para probarlo sin Ableton.
